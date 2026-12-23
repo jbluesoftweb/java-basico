@@ -1,7 +1,5 @@
 package jbluesoft.text;
 
-import java.util.Locale;
-
 public class StringExample {
     void main() {
         String name = " Napoleon Bonaparte";
