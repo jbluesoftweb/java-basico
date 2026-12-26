@@ -4,7 +4,7 @@
   <groupId>lat.jbluesoft</groupId>
   <artifactId>java-basico</artifactId>
   <version>1.0-SNAPSHOT</version>
-  <name>Archetype - java-basico</name>
+  <name>java-basico</name>
   <url>http://maven.apache.org</url>
 
   <properties>
